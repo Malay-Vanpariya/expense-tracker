@@ -1,0 +1,84 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-themeBg text-gray-800;
+}
+
+.container {
+  @apply mx-auto px-4;
+}
+
+/* Design system utility classes */
+.card {
+  @apply bg-white border rounded-xl shadow-sm transition hover:shadow-md;
+}
+.card-title {
+  @apply font-semibold text-gray-700 mb-2;
+}
+.btn {
+  @apply inline-flex items-center justify-center px-4 py-2 rounded-md font-medium transition focus:outline-none focus:ring-2 focus:ring-offset-2;
+}
+.btn-primary {
+  @apply btn bg-primary text-white hover:bg-primary-dark focus:ring-primary;
+}
+.btn-accent {
+  @apply btn bg-accent text-white hover:bg-accent-dark focus:ring-accent;
+}
+.btn-outline {
+  @apply btn border text-gray-700 hover:bg-gray-50 focus:ring-gray-300;
+}
+.input {
+  @apply w-full border rounded-md p-2 focus:outline-none focus:ring-2 focus:ring-primary transition;
+}
+.select {
+  @apply w-full border rounded-md p-2 bg-white focus:outline-none focus:ring-2 focus:ring-primary transition;
+}
+.nav-link {
+  @apply block px-4 py-2 rounded-md text-gray-700 hover:bg-gray-100 transition;
+}
+.table {
+  @apply min-w-full text-sm;
+}
+.table th {
+  @apply text-left p-3 font-semibold text-gray-600 bg-gray-50;
+}
+.table td {
+  @apply p-3;
+}
+.table tr {
+  @apply border-t;
+}
+.table tbody tr:hover {
+  @apply bg-gray-50 transition;
+}
+
+/* Dashboard: Expenses by Category pie colors */
+.pie-panel .recharts-sector {
+  stroke: #ffffff;
+  stroke-width: 1px;
+}
+
+/* Assign a vibrant palette to slices in order */
+.pie-panel .recharts-pie .recharts-pie-sector:nth-child(1) .recharts-sector { fill: #6366F1; }
+.pie-panel .recharts-pie .recharts-pie-sector:nth-child(2) .recharts-sector { fill: #10B981; }
+.pie-panel .recharts-pie .recharts-pie-sector:nth-child(3) .recharts-sector { fill: #F59E0B; }
+.pie-panel .recharts-pie .recharts-pie-sector:nth-child(4) .recharts-sector { fill: #EF4444; }
+.pie-panel .recharts-pie .recharts-pie-sector:nth-child(5) .recharts-sector { fill: #8B5CF6; }
+.pie-panel .recharts-pie .recharts-pie-sector:nth-child(6) .recharts-sector { fill: #06B6D4; }
+.pie-panel .recharts-pie .recharts-pie-sector:nth-child(7) .recharts-sector { fill: #84CC16; }
+.pie-panel .recharts-pie .recharts-pie-sector:nth-child(8) .recharts-sector { fill: #EC4899; }
+.pie-panel .recharts-pie .recharts-pie-sector:nth-child(9) .recharts-sector { fill: #14B8A6; }
+.pie-panel .recharts-pie .recharts-pie-sector:nth-child(10) .recharts-sector { fill: #F97316; }
+.pie-panel .recharts-pie .recharts-pie-sector:nth-child(11) .recharts-sector { fill: #3B82F6; }
+.pie-panel .recharts-pie .recharts-pie-sector:nth-child(12) .recharts-sector { fill: #D946EF; }
+
+/* Optional: better contrast in dark mode */
+.dark .pie-panel .recharts-sector {
+  stroke: #111827;
+}
